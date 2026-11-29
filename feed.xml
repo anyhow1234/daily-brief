@@ -74,5 +74,14 @@
       <itunes:duration>1:49</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-11-28.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Nov 29: a machine as co-author, chip rules freeze data-centre loans, Bangladesh loses orders</title>
+      <description><![CDATA[A Stanford physicist credits GPT-6 Astra as a collaborator on an 83-page quantum gravity paper and peers push back; tighter US chip export rules stall multi-billion dollar data centre loans in Southeast Asia; and Bangladesh's garment industry loses nearly ten percent of foreign orders.]]></description>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-11-29</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-11-29.mp3" length="701856" type="audio/mpeg"/>
+      <itunes:duration>1:56</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-11-29.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
