@@ -92,5 +92,14 @@
       <itunes:duration>1:45</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-11-30.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 3: Gemini's quantum shortcut, Ukraine talks stall, Apple Intelligence lands in China</title>
+      <description><![CDATA[DeepMind says Gemini cut a quantum circuit's estimated resource cost roughly 290-fold and released verifiable proofs; the Kremlin plays down Zelensky talks as Trump concedes the war is hard to solve; and Apple Intelligence arrives in China with iOS 27.3.]]></description>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-03</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-03.mp3" length="640368" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-03.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>

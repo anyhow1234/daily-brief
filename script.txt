@@ -1,9 +1,11 @@
-Welcome to Daily Brief. It's Monday, November 30th, 2026. Three stories in about three minutes.
+Welcome to Daily Brief. It's Thursday, December 3rd, 2026. Three stories in about three minutes.
 
-First, Spain. Right-wing parties have won a clear advantage in the parliamentary election, and Prime Minister Pedro Sanchez has conceded defeat. Turnout was the highest for this stage of voting on record, which suggests the result was driven by engagement rather than apathy. Sanchez's coalition had been under pressure for months, and voters delivered their verdict. What comes next is coalition arithmetic: the right has momentum, but forming a government in a fragmented parliament is a separate job from winning votes.
+First, a research result that deserves attention. Google DeepMind says its Gemini model cut the estimated resource cost of a quantum circuit by roughly two hundred and ninety times. The company also released proofs that let other researchers check what the circuit computes, and how many resources it needs, without running it on quantum hardware. That second part matters more than the number. Verifiable proofs turn a claim into something the field can build on.
 
-Second, a possible opening in the war in Ukraine. President Zelensky says he is willing to negotiate a ceasefire with Russia on the basis of the current line of military contact. That is a shift. Until now Kyiv's public position had been full territorial restoration. The statement does not mean a deal is close, and it does not resolve the question of what happens to the territory on the other side of that line. But it is the first time the words have been said from the Ukrainian side.
+Second, the peace process in Ukraine. The Kremlin has played down the significance of talks involving President Zelensky, while President Trump warned that Vladimir Putin may not actually want a deal. Trump conceded that ending the war is, in his words, tough to solve, after days of high-level meetings in Alaska and Washington. So two summits later, the core obstacle is unchanged: one side is being asked to accept a settlement it has not agreed to describe as a settlement.
 
-Third, the cloud industry's biggest week. AWS re:Invent opens in Las Vegas today, with around sixty thousand attendees and a theme that has become unavoidable: AI agents moving from demonstration to deployment. More than a hundred and forty sessions are dedicated to AI and machine learning. The interesting question is no longer whether agents can work. It is who takes responsibility when they do something nobody asked for.
+Third, Apple Intelligence is finally coming to China. According to reports, the rollout arrives with iOS 27.3, after a long delay caused by regulatory and partnership requirements. For Apple this is not a small market detail. It is the difference between shipping an AI phone and shipping a phone with the AI features switched off in the world's largest smartphone market.
 
-That's your briefing for today. The full transcript is in the show notes. I'll be back tomorrow morning.
+Three stories today, one thread: verification. Proofs for a quantum claim, scepticism about a peace claim, and a product claim that finally has a ship date.
+
+That's your briefing. The full transcript is in the show notes. I'll be back tomorrow morning.

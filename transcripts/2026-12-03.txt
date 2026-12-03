@@ -1,0 +1,11 @@
+Welcome to Daily Brief. It's Thursday, December 3rd, 2026. Three stories in about three minutes.
+
+First, a research result that deserves attention. Google DeepMind says its Gemini model cut the estimated resource cost of a quantum circuit by roughly two hundred and ninety times. The company also released proofs that let other researchers check what the circuit computes, and how many resources it needs, without running it on quantum hardware. That second part matters more than the number. Verifiable proofs turn a claim into something the field can build on.
+
+Second, the peace process in Ukraine. The Kremlin has played down the significance of talks involving President Zelensky, while President Trump warned that Vladimir Putin may not actually want a deal. Trump conceded that ending the war is, in his words, tough to solve, after days of high-level meetings in Alaska and Washington. So two summits later, the core obstacle is unchanged: one side is being asked to accept a settlement it has not agreed to describe as a settlement.
+
+Third, Apple Intelligence is finally coming to China. According to reports, the rollout arrives with iOS 27.3, after a long delay caused by regulatory and partnership requirements. For Apple this is not a small market detail. It is the difference between shipping an AI phone and shipping a phone with the AI features switched off in the world's largest smartphone market.
+
+Three stories today, one thread: verification. Proofs for a quantum claim, scepticism about a peace claim, and a product claim that finally has a ship date.
+
+That's your briefing. The full transcript is in the show notes. I'll be back tomorrow morning.
