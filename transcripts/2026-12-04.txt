@@ -1,0 +1,9 @@
+Welcome to Daily Brief. It's Friday, December 4th, 2026. Three stories in about three minutes.
+
+First, a story at the intersection of AI and national security. According to industry reports, the US National Security Agency has asked OpenAI and Anthropic to pause work in cryptanalysis, and to confine follow-up research to a small team coordinating closely with the agency. The reports have not been confirmed on the record. If accurate, this is a significant moment: the government is not regulating how these models are built, it is claiming a seat inside specific lines of research. It also lands days after DeepMind announced a quantum result with verifiable proofs. The frontier is moving into territory where the state has strong opinions.
+
+Second, the war in Ukraine. Russia has attacked for a third consecutive day, killing at least four people in Kyiv. The strikes follow a previous wave that officials say killed about two dozen civilians, and this one reportedly damaged the German embassy. Poland's military chief has warned publicly that NATO lacks adequate air defences, after three Russian cruise missiles entered Polish airspace last month. The Secretary General says commanders have the tools to defend allied territory. The question is whether those tools are in the right places.
+
+Third, money finding its way to AI science. Discovery Loop, a company founded by former Google chief scientist Jeff Dean, has closed a one point two billion dollar seed round, with investors reported to include Geoffrey Hinton and Fei-Fei Li. Seed rounds of that size are not startup financing. They are bets that the next decade of discovery will be run through simulation and compute.
+
+That's your briefing. Full transcript in the show notes. I'll see you tomorrow.
