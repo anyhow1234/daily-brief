@@ -1,0 +1,9 @@
+Welcome to Daily Brief. It's Sunday, December 6th, 2026. Three stories in about three minutes.
+
+First, encryption. Eight major technology companies, including Amazon, Anthropic, Apple, Google, Microsoft and OpenAI, signed a joint statement backing US government guidance to move to post-quantum encryption standards as soon as possible. The timing is what makes it interesting. The same week, US security agencies warned that the newest AI models can get around some existing encryption systems. Read those together and the message is uncomfortable: the cryptographic assumptions that underpin the internet are being squeezed from two directions at once, by future quantum machines and by present-day models. Upgrading is no longer a theoretical exercise.
+
+Second, an accident in Russia. An explosion at a facility linked to nuclear arms research killed at least five people. Officials say a powder charge detonated at a plant for conventional weapons, sparking a fire. They insist there was no radiation release. The claim may well be true. It is also exactly what any government would say, which is why independent verification matters more than the statement itself.
+
+Third, Nvidia. The company has admitted what it calls control failures at the top, following a week in which its chief executive faced a congressional hearing and questions about export compliance. The admission is notable not because governance failures are rare, but because Nvidia is the company whose chips the entire AI economy is built on. When the supplier of the shovels says its own controls slipped, investors are entitled to ask what else slipped with them.
+
+That's your briefing. Full transcript in the show notes. I'll be back tomorrow morning.

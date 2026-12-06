@@ -110,5 +110,14 @@
       <itunes:duration>1:53</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-04.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 6: eight giants back post-quantum crypto, an explosion in Russia, Nvidia admits control failures</title>
+      <description><![CDATA[Eight tech giants back a rapid move to post-quantum encryption in the same week US agencies warn new AI models can bypass some encryption; an explosion at a Russian nuclear arms research facility kills five; and Nvidia admits control failures at the top.]]></description>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-06</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-06.mp3" length="665856" type="audio/mpeg"/>
+      <itunes:duration>1:50</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-06.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
