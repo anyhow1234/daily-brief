@@ -119,5 +119,14 @@
       <itunes:duration>1:50</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-06.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 8: agent standards converge, Trump warns on a shutdown, Nigeria's toll rises to 80</title>
+      <description><![CDATA[OpenAI, Nvidia, Microsoft and others push agent interoperability on top of MCP and AGENTS.md; Trump says a government shutdown would force a US pullback from Asia, Europe and NATO; and Nigeria's village attack toll rises to about 80.]]></description>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-08</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-08.mp3" length="636480" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-08.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>

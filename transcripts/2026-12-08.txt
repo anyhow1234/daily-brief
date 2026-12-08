@@ -1,0 +1,9 @@
+Welcome to Daily Brief. It's Tuesday, December 8th, 2026. Three stories in about three minutes.
+
+First, the plumbing of the AI agent industry is getting standardised. OpenAI, Nvidia, Microsoft and others have announced a joint push for agent interoperability, built on schemes that already exist in the wild: the Model Context Protocol, AGENTS.md, agent skills and agent plugins. This is less exciting than a new model and more consequential. Standards decide which tools can talk to which agents, and whoever writes the standard shapes the market that follows. The fact that the industry is converging on conventions that practitioners adopted first, rather than ones designed in a committee, tells you where the real momentum is.
+
+Second, a warning from Washington about America's own presence abroad. President Trump said a government shutdown would force the United States to pull back from Asia, Europe, Ukraine and NATO. Whatever one thinks of the politics, the statement describes a mechanism that is rarely spelled out this bluntly: the security guarantees other countries plan around depend on domestic budget votes they cannot influence. Allies heard that clearly.
+
+Third, Nigeria. Officials now say gunmen killed about eighty people during raids on five villages in the central part of the country over two days, up from an earlier count of thirty. The revised figure appeared after local officials and a youth group spoke to reporters. Mass-casualty attacks in that region have become frequent enough that the numbers are sometimes compiled by the communities themselves before authorities confirm them.
+
+That's your briefing. Full transcript in the show notes. I'll see you tomorrow.
