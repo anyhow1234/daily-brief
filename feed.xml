@@ -128,5 +128,14 @@
       <itunes:duration>1:46</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-08.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 9: Europe makes AI liable, Iran signals escalation, a world model goes open source</title>
+      <description><![CDATA[The EU's revised Product Liability Directive brings software and AI under no-fault liability from today; Iran's parliament speaker says he ordered commanders to target US warships; and AMD's World Labs publishes Atlas and plans to open source it.]]></description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-09</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-09.mp3" length="702576" type="audio/mpeg"/>
+      <itunes:duration>1:57</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-09.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>

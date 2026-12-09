@@ -3,74 +3,90 @@
 Welcome to Daily Brief.
 
 2
-00:00:02,226 --> 00:00:05,809
-It's Tuesday, December 8th, 2026.
+00:00:02,226 --> 00:00:05,928
+It's Wednesday, December 9th, 2026.
 
 3
-00:00:05,809 --> 00:00:08,476
+00:00:05,928 --> 00:00:08,595
 Three stories in about three minutes.
 
 4
-00:00:08,476 --> 00:00:13,309
-First, the plumbing of the AI agent industry is getting standardised.
+00:00:08,595 --> 00:00:14,297
+First, the question we have been circling for two weeks finally gets a legal answer in Europe.
 
 5
-00:00:13,309 --> 00:00:27,940
-OpenAI, Nvidia, Microsoft and others have announced a joint push for agent interoperability, built on schemes that already exist in the wild: the Model Context Protocol, AGENTS.md, agent skills and agent plugins.
+00:00:14,297 --> 00:00:25,059
+The EU's revised Product Liability Directive takes effect today, and it puts software, explicitly including AI systems, inside the bloc's no-fault liability rules.
 
 6
-00:00:27,940 --> 00:00:31,880
-This is less exciting than a new model and more consequential.
+00:00:25,059 --> 00:00:27,119
+Two details matter.
 
 7
-00:00:31,880 --> 00:00:38,654
-Standards decide which tools can talk to which agents, and whoever writes the standard shapes the market that follows.
+00:00:27,119 --> 00:00:32,119
+Manufacturers can be held liable for defects without proof of negligence.
 
 8
-00:00:38,654 --> 00:00:48,130
-The fact that the industry is converging on conventions that practitioners adopted first, rather than ones designed in a committee, tells you where the real momentum is.
+00:00:32,119 --> 00:00:38,285
+And when a complex technology makes a defect too hard to prove, courts may presume one exists.
 
 9
-00:00:48,130 --> 00:00:52,714
-Second, a warning from Washington about America's own presence abroad.
+00:00:38,285 --> 00:00:44,988
+That second clause is aimed directly at systems that no one, including their builders, can fully explain.
 
 10
-00:00:52,714 --> 00:01:00,083
-President Trump said a government shutdown would force the United States to pull back from Asia, Europe, Ukraine and NATO.
+00:00:44,988 --> 00:00:52,976
+After a fortnight of stories about agents breaking into a Swiss power grid and a university server, the law has arrived with a position.
 
 11
-00:01:00,083 --> 00:01:12,035
-Whatever one thinks of the politics, the statement describes a mechanism that is rarely spelled out this bluntly: the security guarantees other countries plan around depend on domestic budget votes they cannot influence.
+00:00:52,976 --> 00:00:56,690
+Second, a serious escalation signal from Iran.
 
 12
-00:01:12,035 --> 00:01:14,238
-Allies heard that clearly.
+00:00:56,690 --> 00:01:04,404
+The speaker of Iran's parliament says he ordered commanders to target US warships if they continued advancing during negotiations.
 
 13
-00:01:14,238 --> 00:01:16,440
-Third, Nigeria.
+00:01:04,404 --> 00:01:09,345
+The claim has not been independently confirmed, and it may be domestic signalling.
 
 14
-00:01:16,440 --> 00:01:25,845
-Officials now say gunmen killed about eighty people during raids on five villages in the central part of the country over two days, up from an earlier count of thirty.
+00:01:09,345 --> 00:01:18,357
+But it comes alongside new US sanctions on Iran announced by the Treasury, and reports that the Revolutionary Guard has been active in the Strait of Hormuz.
 
 15
-00:01:25,845 --> 00:01:31,083
-The revised figure appeared after local officials and a youth group spoke to reporters.
+00:01:18,357 --> 00:01:24,416
+Negotiation and threat are running in parallel, which is usually the phase before one of them stops.
 
 16
-00:01:31,083 --> 00:01:39,750
-Mass-casualty attacks in that region have become frequent enough that the numbers are sometimes compiled by the communities themselves before authorities confirm them.
+00:01:24,416 --> 00:01:26,928
+Third, the world model race.
 
 17
-00:01:39,750 --> 00:01:41,547
-That's your briefing.
+00:01:26,928 --> 00:01:34,821
+AMD's World Labs has published a technical report for Atlas, and the company says it plans to open source it early next year.
 
 18
-00:01:41,547 --> 00:01:44,166
-Full transcript in the show notes.
+00:01:34,821 --> 00:01:40,857
+World models try to learn how physical environments behave, not just how text is distributed.
 
 19
-00:01:44,166 --> 00:01:46,035
+00:01:40,857 --> 00:01:44,797
+That is the piece robotics needs and language models lack.
+
+20
+00:01:44,797 --> 00:01:50,761
+Three stories, one shape: liability, escalation, and the machinery that will need both.
+
+21
+00:01:50,761 --> 00:01:52,559
+That's your briefing.
+
+22
+00:01:52,559 --> 00:01:55,178
+Full transcript in the show notes.
+
+23
+00:01:55,178 --> 00:01:57,047
 I'll see you tomorrow.
 
