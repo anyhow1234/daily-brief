@@ -137,5 +137,14 @@
       <itunes:duration>1:57</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-09.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 10: the Fed hikes and watches AI, a pause on data centres, Brussels talks on Ukraine</title>
+      <description><![CDATA[The Fed raises rates a quarter point while its chair warns about AI risks to the financial system; a US senator proposes a one-year pause on new AI data centre construction; and Ukraine, European and US officials meet in Brussels with a prisoner exchange expected.]]></description>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-10</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-10.mp3" length="610704" type="audio/mpeg"/>
+      <itunes:duration>1:41</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-10.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>

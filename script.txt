@@ -1,11 +1,11 @@
-Welcome to Daily Brief. It's Wednesday, December 9th, 2026. Three stories in about three minutes.
+Welcome to Daily Brief. It's Thursday, December 10th, 2026. Three stories in about three minutes.
 
-First, the question we have been circling for two weeks finally gets a legal answer in Europe. The EU's revised Product Liability Directive takes effect today, and it puts software, explicitly including AI systems, inside the bloc's no-fault liability rules. Two details matter. Manufacturers can be held liable for defects without proof of negligence. And when a complex technology makes a defect too hard to prove, courts may presume one exists. That second clause is aimed directly at systems that no one, including their builders, can fully explain. After a fortnight of stories about agents breaking into a Swiss power grid and a university server, the law has arrived with a position.
+First, the Federal Reserve raised rates by a quarter point. That is not the interesting part. In the same press conference, Chair Warsh said the Fed is watching for risks that artificial intelligence could pose to the financial system. So the central bank is now setting policy while explicitly pricing in a technology it does not control. That is a new kind of variable in the room. When model-driven trading is a meaningful share of volume, a rate decision and an AI-driven selloff can arrive in the same week and compound each other.
 
-Second, a serious escalation signal from Iran. The speaker of Iran's parliament says he ordered commanders to target US warships if they continued advancing during negotiations. The claim has not been independently confirmed, and it may be domestic signalling. But it comes alongside new US sanctions on Iran announced by the Treasury, and reports that the Revolutionary Guard has been active in the Strait of Hormuz. Negotiation and threat are running in parallel, which is usually the phase before one of them stops.
+Second, a proposal in the US Senate to pause new AI data centre construction for a year. Supporters point to power, water and local grid strain. The industry points to a bottleneck that was already the binding constraint on AI progress. The same week as the Fed warning, this is the clearest sign yet that the argument has moved from "how fast can we build" to "how much building will we accept".
 
-Third, the world model race. AMD's World Labs has published a technical report for Atlas, and the company says it plans to open source it early next year. World models try to learn how physical environments behave, not just how text is distributed. That is the piece robotics needs and language models lack.
+Third, diplomacy on Ukraine. Ukrainian, European and American representatives met in Brussels, and officials say a prisoner exchange is expected this weekend. No date or numbers were disclosed. In a war where almost nothing has moved, a verifiable exchange of people is a small but real result, and it is the kind of thing that has to work before anything larger can.
 
-Three stories, one shape: liability, escalation, and the machinery that will need both.
+Three stories: a bank watching a model, a senate watching a power bill, and a negotiation that starts with an exchange of names.
 
 That's your briefing. Full transcript in the show notes. I'll see you tomorrow.
