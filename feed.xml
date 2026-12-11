@@ -146,5 +146,14 @@
       <itunes:duration>1:41</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-10.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 11: a drone down over Hormuz, the House constrains Iran action, Meta reads what you see</title>
+      <description><![CDATA[Iran says its electronic warfare brought down a US drone over the Strait of Hormuz as another tanker hits a mine; the US House narrowly passes a bill requiring congressional authorisation for hostile action against Iran; and Meta unveils a brain decoder that reconstructs images from MRI scans.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-11</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-11.mp3" length="649728" type="audio/mpeg"/>
+      <itunes:duration>1:48</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-11.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
