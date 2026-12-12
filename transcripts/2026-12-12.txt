@@ -1,0 +1,11 @@
+Welcome to Daily Brief. It's Saturday, December 12th, 2026. Three stories in about three minutes.
+
+First, a phone call that moved oil. President Putin and President Trump spoke for forty five minutes, and Moscow says Putin proposed a ceasefire over the New Year holidays. The Kremlin's readout says Trump again pushed for a final peace deal as soon as possible. The call came two days after Secretary of State Rubio publicly lowered expectations of a quick end. Markets made their own judgement: crude fell about six percent, with both benchmarks down more than seven percent on the week. A holiday ceasefire is not a peace treaty. But oil traders heard something.
+
+Second, OpenAI released GPT-6.3 Astra, describing it as better at coding, visual design and professional work, with the ability to run autonomous tasks for more than a day. The price per million tokens is unchanged from the previous version. That last detail matters more than the benchmark scores. If capability goes up and price stays flat, the economics of doing work with these systems shifts for everyone at once.
+
+Third, a number that reframes the argument about AI and energy. Data from an AI model aggregator suggests agents are now consuming about two hundred trillion tokens a week, against roughly twenty four trillion for human users. Elon Musk reposted the figure with a prediction: within two to three years, agents will consume a thousand times what humans do. Whether that forecast is right or not, the direction is already visible, and it explains why the Senate is arguing about data centres.
+
+So today: a ceasefire proposal, a cheaper capable model, and a consumption curve that is bending away from us.
+
+That's your briefing. Full transcript in the show notes. I'll see you Monday.

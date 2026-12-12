@@ -155,5 +155,14 @@
       <itunes:duration>1:48</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-11.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 12: a 45-minute call and a holiday ceasefire proposal, GPT-6.3 Astra, agents out-consume humans</title>
+      <description><![CDATA[Putin and Trump speak for 45 minutes as Moscow proposes a New Year ceasefire and crude falls six percent; OpenAI releases GPT-6.3 Astra with day-long autonomous tasks at the same price; and AI agents now consume about ten times the tokens of human users.]]></description>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-12</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-12.mp3" length="690048" type="audio/mpeg"/>
+      <itunes:duration>1:55</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-12.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
