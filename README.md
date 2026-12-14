@@ -28,7 +28,7 @@ podcast-demo/
 ## 手动出一集（验证用）
 
 ```bash
-cd ~/CodexSpace/临时/chores/podcast-demo
+cd ~/Mine/MyApp/podcast-demo
 export PATH="$HOME/Library/Python/3.9/bin:$PATH"
 
 # 1. 写稿（或用编辑器写 script.txt）
@@ -67,10 +67,10 @@ RRULE:FREQ=DAILY;BYHOUR=7;BYMINUTE=0
 1. 用 web_search 找过去 24 小时的 3-4 条国际要闻（政治/经济/科技各选）
 2. 写成 300 词左右的英文播客稿，口语化、适合听力练习；
    开头报日期、报三条主题，结尾一句收束。不要用列表，要连成段落
-3. 把稿子写到 ~/CodexSpace/临时/chores/podcast-demo/script.txt
+3. 把稿子写到 ~/Mine/MyApp/podcast-demo/script.txt
 4. 用 edge-tts 合成音频：
    export PATH="$HOME/Library/Python/3.9/bin:$PATH"
-   cd ~/CodexSpace/临时/chores/podcast-demo
+   cd ~/Mine/MyApp/podcast-demo
    edge-tts --voice en-US-AriaNeural --rate=+5% \
      --text "$(cat script.txt)" --write-media episode.mp3 --write-subtitles episode.vtt
 5. 发布：
