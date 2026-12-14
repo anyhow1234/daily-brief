@@ -164,5 +164,14 @@
       <itunes:duration>1:55</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-12.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 14: the G20 opens in Miami, GPT-6.3 learns to see and hear, a strike in Khan Younis</title>
+      <description><![CDATA[Xi meets Merz and EU leaders as the G20 opens in Miami; GPT-6.3 Astra adds native audio and video understanding plus continuous reasoning; and an Israeli strike in Khan Younis kills a pregnant woman whose baby survives.]]></description>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-14</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-14.mp3" length="729360" type="audio/mpeg"/>
+      <itunes:duration>2:01</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-14.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>

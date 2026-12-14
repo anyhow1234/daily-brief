@@ -138,7 +138,21 @@ def main() -> int:
     )
     if r.returncode != 0 and "nothing to commit" not in (r.stdout + r.stderr):
         print(r.stdout, r.stderr, file=sys.stderr)
-    subprocess.run(["git", "push"], cwd=ROOT, check=True)
+    # push 加退避重试：代理环境下 HTTP/2 层偶发失败，第一次失败后强制 HTTP/1.1
+    import time as _time
+    last_err = None
+    for attempt in range(3):
+        r = subprocess.run(["git", "push"], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode == 0:
+            break
+        last_err = (r.stderr or r.stdout or "").strip()
+        print(f"push 第 {attempt + 1} 次失败：{last_err[:200]}", file=sys.stderr)
+        subprocess.run(["git", "config", "http.version", "HTTP/1.1"], cwd=ROOT,
+                       capture_output=True)
+        _time.sleep(3 * (attempt + 1))
+    else:
+        print("❌ 三次 push 均失败，本地提交已保留，请手动执行 git push", file=sys.stderr)
+        return 2
 
     print(f"✅ 已发布 {args.date}")
     print(f"   音频：{BASE_URL}/audio/{name}  ({size/1024:.0f} KB, {duration})")
