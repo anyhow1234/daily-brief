@@ -173,5 +173,14 @@
       <itunes:duration>2:01</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-14.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 15: G20 opens in Miami, Apple Intelligence lands in China with Qwen, quantum export controls widen</title>
+      <description><![CDATA[World leaders open the G20 in Miami focused on peace and trade; Apple Intelligence launches in China powered by Alibaba's Qwen; and Washington expands export controls to quantum semiconductors as Beijing vows to respond.]]></description>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-15</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-15.mp3" length="677376" type="audio/mpeg"/>
+      <itunes:duration>1:52</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-15.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
