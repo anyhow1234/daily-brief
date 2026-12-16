@@ -1,0 +1,11 @@
+Welcome to Daily Brief. It's Wednesday, December 16th, 2026. Three stories in about three minutes.
+
+First, the G20 in Miami ends with a split over artificial intelligence. In the session on AI and energy, President Trump said the United States rejects any globalist framework meant to restrict or over-regulate superintelligence. Italy's Prime Minister Meloni took the opposite tone, urging leaders to agree shared and verifiable commitments between governments and AI developers, with human oversight built in. She pointed to warnings from Washington and leading tech companies that AI has identified flaws in cryptographic systems currently in use. Two leaders, one summit floor, and a very wide gap on who should write the rules for the next generation of machines.
+
+Second, missile strikes on Kyiv late Tuesday killed at least seven people and injured twelve, according to the city's mayor. President Zelensky said the attack came just as US special envoys Witkoff and Kushner were heading to Ukraine's borders to support a prisoner exchange and step up humanitarian efforts. Negotiation and violence are again moving at the same speed, and each side seems to be making its argument with whatever it has on the table.
+
+Third, Google has released Gemini Decision 2, a new model built for automated decision-making. Its score on the Artificial Analysis decision index rose thirteen points to seventy-nine, placing it at the top, while end-to-end API latency fell to between one hundred twenty and one hundred seventy milliseconds. It natively handles text, images, audio, video and PDFs, and a single request can carry hundreds of decisions while input is billed once. These are the building blocks of agents that operate without a human in the loop.
+
+So today: who writes the AI rules, who holds the line in a war, and how fast a machine is allowed to decide.
+
+That's your briefing. Full transcript in the show notes. I'll see you tomorrow.

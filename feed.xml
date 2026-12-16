@@ -182,5 +182,14 @@
       <itunes:duration>1:52</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-15.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 16: Trump and Meloni split on AI rules, missile strikes hit Kyiv, Gemini Decision 2 ships</title>
+      <description><![CDATA[At the G20 in Miami Trump rejects global AI regulation while Meloni calls for shared verifiable commitments; missile strikes on Kyiv kill seven as US envoys head to support a prisoner exchange; and Google releases Gemini Decision 2 for automated decision-making.]]></description>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-16</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-16.mp3" length="732240" type="audio/mpeg"/>
+      <itunes:duration>2:02</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-16.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
