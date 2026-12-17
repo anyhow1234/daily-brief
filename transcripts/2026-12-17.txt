@@ -1,0 +1,11 @@
+Welcome to Daily Brief. It's Thursday, December 17th, 2026. Three stories in about three minutes.
+
+First, North Korea fired an unidentified projectile into the West Sea on Wednesday, according to South Korea's Joint Chiefs of Staff. The launch came as South Korean President Lee Jae-myung was travelling abroad for a summit with President Trump at Mar-a-Lago on Friday. On the same day, state media reported that Kim Jong-un had inspected a major munitions factory, calling for faster modernisation of the defence industry. A missile test and a factory visit on the same date is usually the message before the meeting.
+
+Second, Russia and Ukraine have begun their largest prisoner exchange of the war, now in its second day. Officials have not released final totals, but the scale makes it the biggest swap so far. Exchanges of this kind are one of the few channels that keeps working when everything else has stalled. Neither side has given a final figure yet.
+
+Third, artificial intelligence is being deployed inside the security industry itself. Google has launched Gemini Titanium, which it calls its most advanced cybersecurity model. It covers seven core capabilities including finding, validating and fixing vulnerabilities. In a forty-eight-hour test, five researchers and their teams used it to report more than one hundred previously undisclosed security flaws. That is a very short window and a very large number. If it holds up under review, the same tool that finds bugs for defenders will also be available to whoever points it at a target first.
+
+So today: a missile test before a summit, an exchange that is still moving, and a machine that finds what humans missed.
+
+That's your briefing. Full transcript in the show notes. I'll see you tomorrow.

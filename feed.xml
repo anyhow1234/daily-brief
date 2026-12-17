@@ -191,5 +191,14 @@
       <itunes:duration>2:02</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-16.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 17: North Korea fires before a summit, the war's largest prisoner swap, Gemini Titanium hunts bugs</title>
+      <description><![CDATA[North Korea fires a projectile into the West Sea as South Korea's president heads to a Mar-a-Lago summit; Russia and Ukraine begin their largest prisoner exchange of the war; and Google launches Gemini Titanium, which helped report over one hundred security flaws.]]></description>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-17</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-17.mp3" length="668160" type="audio/mpeg"/>
+      <itunes:duration>1:51</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-17.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
