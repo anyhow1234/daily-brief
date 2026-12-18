@@ -200,5 +200,14 @@
       <itunes:duration>1:51</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-17.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 18: tech rallies as AI deals pile up, Ukraine hits the Crimea bridge, 00m of stolen chips</title>
+      <description><![CDATA[The Nasdaq jumps as Nvidia gains nearly 12 percent on three huge AI deals; Ukraine strikes the Crimean bridge again as three die in Luhansk; and police recover more than 200 million dollars of Nvidia chips from a stolen truck.]]></description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-18</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-18.mp3" length="657072" type="audio/mpeg"/>
+      <itunes:duration>1:49</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-18.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>

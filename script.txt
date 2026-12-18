@@ -1,11 +1,11 @@
-Welcome to Daily Brief. It's Thursday, December 17th, 2026. Three stories in about three minutes.
+Welcome to Daily Brief. It's Friday, December 18th, 2026. Three stories in about three minutes.
 
-First, North Korea fired an unidentified projectile into the West Sea on Wednesday, according to South Korea's Joint Chiefs of Staff. The launch came as South Korean President Lee Jae-myung was travelling abroad for a summit with President Trump at Mar-a-Lago on Friday. On the same day, state media reported that Kim Jong-un had inspected a major munitions factory, calling for faster modernisation of the defence industry. A missile test and a factory visit on the same date is usually the message before the meeting.
+First, a dramatic day for the AI trade on Wall Street. The Nasdaq rose more than four percent, led by chip stocks, with Nvidia up nearly twelve percent, adding close to three hundred and fifty billion dollars in market value in a single session. Behind the rally are three big deals: Apple signed an eight point five billion dollar partnership with Micron; Nvidia is providing fifteen point seven billion dollars in equipment financing to Oracle; and Anthropic is reportedly negotiating to raise about seventeen billion dollars to buy Nvidia chips. After a month of doubts about the AI narrative, capital is clearly still being deployed.
 
-Second, Russia and Ukraine have begun their largest prisoner exchange of the war, now in its second day. Officials have not released final totals, but the scale makes it the biggest swap so far. Exchanges of this kind are one of the few channels that keeps working when everything else has stalled. Neither side has given a final figure yet.
+Second, the war in Ukraine. Ukraine has struck the Crimean bridge again, marking a fresh attack on the key link between Russia and the peninsula it annexed in 2014. Meanwhile, three people were killed and eight wounded in a Ukrainian strike in the Russian-controlled Luhansk region, according to the local leader. The attacks continue even as US officials press ahead with efforts to advance peace talks, which makes the gap between diplomacy and the battlefield as wide as ever.
 
-Third, artificial intelligence is being deployed inside the security industry itself. Google has launched Gemini Titanium, which it calls its most advanced cybersecurity model. It covers seven core capabilities including finding, validating and fixing vulnerabilities. In a forty-eight-hour test, five researchers and their teams used it to report more than one hundred previously undisclosed security flaws. That is a very short window and a very large number. If it holds up under review, the same tool that finds bugs for defenders will also be available to whoever points it at a target first.
+Third, an unexpected crime story. Police in California stopped a stolen truck and found more than two hundred million dollars worth of Nvidia chips inside. Investigators say they interrupted a sophisticated criminal enterprise. When a single shipment of chips is worth more than most companies, organized crime notices.
 
-So today: a missile test before a summit, an exchange that is still moving, and a machine that finds what humans missed.
+So today: money pouring into chips, a bridge under attack, and a truckload of silicon worth a fortune.
 
-That's your briefing. Full transcript in the show notes. I'll see you tomorrow.
+That's your briefing. Full transcript in the show notes. I'll see you on Monday.
