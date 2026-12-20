@@ -218,5 +218,14 @@
       <itunes:duration>2:00</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-19.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 20: earthquake in Türkiye, China's new AI cooperation body, a DeepMind researcher warns of an AI Chernobyl</title>
+      <description><![CDATA[A magnitude 5.7 earthquake strikes eastern Türkiye; China's foreign minister offers six measures to the World Artificial Intelligence Cooperation Organization in Shanghai; and a senior DeepMind interpretability researcher resigns, warning of an AI Chernobyl.]]></description>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-20</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-20.mp3" length="684864" type="audio/mpeg"/>
+      <itunes:duration>1:54</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-20.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>

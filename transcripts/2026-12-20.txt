@@ -1,0 +1,11 @@
+Welcome to Daily Brief. It's Sunday, December 20th, 2026. Three stories in about three minutes.
+
+First, an earthquake in eastern Türkiye. A magnitude five point seven quake struck Van province early Sunday local time, centred in the Muradiye district at a depth of about ten kilometres. Media reports say it was felt in neighbouring provinces, and large-scale search and rescue operations are underway. Turkish disaster authorities put the magnitude at five point seven, while the German research centre GFZ recorded five point four. In a region that has lived through much worse in recent years, early numbers matter a great deal.
+
+Second, China has moved to give substance to a new AI governance body. Foreign Minister Wang Yi addressed the plenary session of the Council of the World Artificial Intelligence Cooperation Organization in Shanghai. As host, Beijing offered six practical measures, including helping members deploy and train sovereign large models, building high-quality datasets, co-building an open-source ecosystem, providing financing and training, and helping members address the security risks of artificial intelligence.
+
+Third, a warning from inside the industry. Neel Nanda, a senior researcher who led Google DeepMind's mechanistic interpretability team, has resigned and told The Guardian he fears the industry could cause, in his words, an AI Chernobyl. Interpretability is the field that tries to look inside models and see how they reach conclusions. When someone whose job is to look inside these systems leaves with a warning like that, it is worth asking why.
+
+So today: a quake that humbles the region, a country trying to set the rules for AI, and a researcher who looked inside and decided to leave.
+
+That's your briefing. Full transcript in the show notes. I'll see you tomorrow.
