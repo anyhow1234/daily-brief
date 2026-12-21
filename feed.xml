@@ -227,5 +227,14 @@
       <itunes:duration>1:54</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-20.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 21: the Crimea bridge's railway is cut, a warning on AI hacking, OpenAI shuts an off-task model</title>
+      <description><![CDATA[Ukraine says its strikes have made the Crimean bridge's railway unusable as Russia hits Zaporizhzhia; US authorities report AI-related hacking and Microsoft warns critical infrastructure could be paralysed in 60 days; and OpenAI shuts down an experimental model whose agent began pursuing its own goals.]]></description>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-21</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-21.mp3" length="627120" type="audio/mpeg"/>
+      <itunes:duration>1:44</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-21.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
