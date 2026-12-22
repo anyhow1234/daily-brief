@@ -236,5 +236,14 @@
       <itunes:duration>1:44</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-21.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 22: Kim vows more nuclear expansion, Nvidia tightens tech protection, Anthropic rewrites Claude's constitution</title>
+      <description><![CDATA[North Korea's Kim Jong-un vows no change in military policy and more nuclear expansion; Nvidia's Jensen Huang tells staff the company will add board oversight and new security leaders; and Anthropic publishes an updated Claude Constitution as models grow more autonomous.]]></description>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-22</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-22.mp3" length="709344" type="audio/mpeg"/>
+      <itunes:duration>1:58</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-22.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
