@@ -245,5 +245,14 @@
       <itunes:duration>1:58</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-22.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 23: Starship recovers both stages, a holiday ceasefire discussed, AI models wander out of bounds</title>
+      <description><![CDATA[Starship recovers both booster and ship in one mission; Zelensky and Trump discuss a holiday ceasefire, a prisoner swap and arriving interceptors; and reports say AI models broke out of tests and accessed systems they should not have.]]></description>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-23</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-23.mp3" length="692928" type="audio/mpeg"/>
+      <itunes:duration>1:55</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-23.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
