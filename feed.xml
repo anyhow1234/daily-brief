@@ -254,5 +254,14 @@
       <itunes:duration>1:55</itunes:duration>
       <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-23.vtt" type="text/vtt" language="en"/>
     </item>
+    <item>
+      <title>Dec 24: a 48-hour Christmas ceasefire, Altman calls for an AI regulator, Trump meets Israel's new PM</title>
+      <description><![CDATA[Russia says a 48-hour Christmas truce is in effect along the whole Ukrainian frontline; OpenAI's Sam Altman calls for a federal AI regulator and a capability ceiling; and Trump tells Israel's new prime minister there are no current plans for strikes on Iran.]]></description>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-24</guid>
+      <enclosure url="https://anyhow1234.github.io/daily-brief/audio/2026-12-24.mp3" length="725184" type="audio/mpeg"/>
+      <itunes:duration>2:00</itunes:duration>
+      <podcast:transcript url="https://anyhow1234.github.io/daily-brief/transcripts/2026-12-24.vtt" type="text/vtt" language="en"/>
+    </item>
   </channel>
 </rss>
